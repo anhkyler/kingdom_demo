@@ -307,13 +307,16 @@ cite { font-style: italic; }
 .crisis-strip { background: var(--marigold); color: var(--plum-deep); text-align: center; font-size: 14.5px; font-weight: 600; padding: 8px var(--gutter); }
 .crisis-strip a { color: var(--plum-deep); }
 .bk-head h1 { max-width: none; margin-bottom: .3em; }
+.page-head.bk-head .wrap { grid-template-columns: 7fr 5fr; align-items: center; }
+.bk-hero-photo { margin: 0; aspect-ratio: 4 / 3; outline: 1px solid var(--marigold); outline-offset: 10px; }
+.bk-hero-photo img { object-position: 60% 40%; }
 .bk-tag { font-size: 15px; letter-spacing: .02em; color: var(--marigold-soft); margin-bottom: 14px; }
 .page-head p.bk-verse { font-family: var(--display); font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.8rem); line-height: 1.3; color: var(--marigold); margin-bottom: 18px; }
 .bk-verse span { font-family: var(--sans); font-style: normal; font-size: 15px; color: var(--mauve); white-space: nowrap; }
 .bk-yes { color: var(--linen); }
 .btn-line.light { color: var(--linen); }
 .btn-line.light:hover { background: var(--linen); color: var(--plum); border-color: var(--linen); }
-.bk-photo { aspect-ratio: 4 / 5; }
+.bk-photo { aspect-ratio: 4 / 3; }
 .promise { list-style: none; max-width: 62ch; margin: 36px auto 0; padding: 0; text-align: left; color: var(--on-dark); }
 .promise li { padding: 16px 0; border-top: 1px solid rgba(217, 195, 207, .2); }
 .promise li:last-child { border-bottom: 1px solid rgba(217, 195, 207, .2); }
@@ -361,6 +364,8 @@ cite { font-style: italic; }
   .home-help .arch, .support-split .arch, .contact-photo { max-width: 360px; }
   .sis-photo .arch-wide { aspect-ratio: 4 / 3; }
   .bk-photo { max-width: 360px; }
+  .page-head.bk-head .wrap { grid-template-columns: 1fr; }
+  .bk-hero-photo { max-width: 460px; width: 100%; margin: 0 auto; }
   /* Center the narrowed photos once columns stack. !important beats the inline style="margin:0" on the figures. */
   .page-head .arch, .home-hero .arch, .fdr-arch, .person .arch,
   .home-help .arch, .support-split .arch, .contact-photo, .bk-photo {
