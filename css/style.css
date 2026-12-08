@@ -360,12 +360,20 @@ cite { font-style: italic; }
   .person .arch { max-width: 280px; }
   .home-help .arch, .support-split .arch, .contact-photo { max-width: 360px; }
   .sis-photo .arch-wide { aspect-ratio: 4 / 3; }
+  .bk-photo { max-width: 360px; }
+  /* Center the narrowed photos once columns stack. !important beats the inline style="margin:0" on the figures. */
+  .page-head .arch, .home-hero .arch, .fdr-arch, .person .arch,
+  .home-help .arch, .support-split .arch, .contact-photo, .bk-photo {
+    margin-left: auto !important; margin-right: auto !important;
+  }
 }
 @media (max-width: 600px) {
   body { font-size: 16.5px; }
   .form { grid-template-columns: 1fr; }
   .fdr-side { grid-template-columns: 1fr; }
-  .fdr-grad { max-width: 220px; }
+  .fdr-grad { max-width: 220px; margin: 0 auto; }
+  .fdr-grad figcaption { text-align: center; }
+  .partner-logos { justify-content: center; }
   .partner-logos img { height: 72px; }
   .footer-bar { flex-direction: column; }
 }
